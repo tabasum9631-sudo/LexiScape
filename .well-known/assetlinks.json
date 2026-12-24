@@ -1,12 +1,8 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "YOUR_PACKAGE_NAME",
-      "sha256_cert_fingerprints": [
-        "YOUR_SHA256_FINGERPRINT"
-      ]
-    }
-  }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.lexi_scape_39pz.twa",
+        "sha256_cert_fingerprints": ["E4:74:2A:BC:C9:1F:16:D4:AE:88:87:3C:3F:E7:AB:62:62:EB:E9:CB:35:51:A6:16:0F:88:D0:D3:D0:8D:73:6C"]
+      }
+    }]
