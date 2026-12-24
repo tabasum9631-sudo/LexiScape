@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  html,
+  body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-body);
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+@keyframes tilePop {
+  0% {
+    transform: scale(0.65);
+    opacity: 0.4;
+  }
+  65% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes tileShake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-5px) rotate(-1.5deg);
+  }
+  40% {
+    transform: translateX(5px) rotate(1.5deg);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes tilePulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes bannerPop {
+  0% {
+    transform: translateY(10px) scale(0.8);
+    opacity: 0;
+  }
+  18% {
+    transform: translateY(0) scale(1.06);
+    opacity: 1;
+  }
+  82% {
+    transform: translateY(-2px) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-10px) scale(0.95);
+    opacity: 0;
+  }
+}
+
+@keyframes sparkleBurst {
+  0% {
+    transform: translate(0, 0) scale(0.3) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--tx, 0px), var(--ty, -40px)) scale(1.1) rotate(120deg);
+    opacity: 0;
+  }
+}
+
+@keyframes flyToTarget {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--dx, 0px), var(--dy, -120px)) scale(0.65);
+    opacity: 0;
+  }
+}
+
+@keyframes rocketLaunch {
+  0% {
+    transform: translate(var(--rx0, 0px), var(--ry0, 0px)) scale(0.8) rotate(-35deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--rx1, 0px), var(--ry1, -240px)) scale(1.25) rotate(-35deg);
+    opacity: 0;
+  }
+}
+
+@keyframes slowPan {
+  0% {
+    transform: scale(1.04) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.1) translate3d(-1.5%, -1%, 0);
+  }
+  100% {
+    transform: scale(1.04) translate3d(0, 0, 0);
+  }
+}
+
+.animate-tile-pop {
+  animation: tilePop 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-shake {
+  animation: tileShake 320ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+.animate-tile-pulse {
+  animation: tilePulse 260ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-banner-pop {
+  animation: bannerPop 1350ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-sparkle {
+  animation: sparkleBurst 750ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fly {
+  animation: flyToTarget 420ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-rocket {
+  animation: rocketLaunch 650ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-slow-pan {
+  animation: slowPan 26s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-slow-pan,
+  .animate-tile-pop,
+  .animate-shake,
+  .animate-tile-pulse,
+  .animate-banner-pop,
+  .animate-sparkle,
+  .animate-fly,
+  .animate-rocket {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

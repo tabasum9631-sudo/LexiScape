@@ -1,0 +1,6 @@
+{
+  "name": "LexiScape",
+  "description": "A scenic Wordscapes-style word connect and intersecting crossword puzzle game across five languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

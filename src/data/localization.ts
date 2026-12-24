@@ -1,0 +1,415 @@
+import { ChapterInfo, LanguageCode, LevelTheme } from '../types/game';
+
+export const LANGUAGE_LABELS: Record<LanguageCode, { name: string; nativeName: string; code: string }> = {
+  en: { name: 'English', nativeName: 'English', code: 'EN' },
+  es: { name: 'Spanish', nativeName: 'Español', code: 'ES' },
+  de: { name: 'German', nativeName: 'Deutsch', code: 'DE' },
+  fr: { name: 'French', nativeName: 'Français', code: 'FR' },
+  pt: { name: 'Portuguese', nativeName: 'Português', code: 'PT' },
+};
+
+export const CHAPTERS: ChapterInfo[] = [
+  {
+    id: 1,
+    image: '/src/assets/images/chapter_cozy_classroom_1797404482257.jpg',
+    fallbackGradient: 'linear-gradient(160deg, #451a03 0%, #78350f 45%, #1c1917 100%)',
+    names: {
+      en: 'Cozy Classroom',
+      es: 'Aula Acogedora',
+      de: 'Gemütliches Klassenzimmer',
+      fr: 'Salle Chaleureuse',
+      pt: 'Sala Aconchegante',
+    },
+  },
+  {
+    id: 2,
+    image: '/src/assets/images/chapter_sunny_courtyard_1797404483670.jpg',
+    fallbackGradient: 'linear-gradient(160deg, #14532d 0%, #3f6212 45%, #1c1917 100%)',
+    names: {
+      en: 'Sunny Courtyard',
+      es: 'Patio Soleado',
+      de: 'Sonniger Innenhof',
+      fr: 'Cour Ensoleillée',
+      pt: 'Pátio Ensolarado',
+    },
+  },
+  {
+    id: 3,
+    image: '/src/assets/images/chapter_autumn_scenery_1797404484073.jpg',
+    fallbackGradient: 'linear-gradient(160deg, #7c2d12 0%, #b45309 45%, #27272a 100%)',
+    names: {
+      en: 'Autumn Grove',
+      es: 'Bosque de Otoño',
+      de: 'Herbsthain',
+      fr: "Bosquet d'Automne",
+      pt: 'Bosque de Outono',
+    },
+  },
+  {
+    id: 4,
+    image: '/src/assets/images/chapter_mountain_lake_1797404482565.jpg',
+    fallbackGradient: 'linear-gradient(160deg, #0c4a6e 0%, #1e3a8a 45%, #0f172a 100%)',
+    names: {
+      en: 'Alpine Lake',
+      es: 'Lago Alpino',
+      de: 'Bergsee',
+      fr: 'Lac Alpin',
+      pt: 'Lago Alpino',
+    },
+  },
+  {
+    id: 5,
+    image: '/src/assets/images/chapter_coastal_twilight_1797404483460.jpg',
+    fallbackGradient: 'linear-gradient(160deg, #1e1b4b 0%, #9a3412 55%, #09090b 100%)',
+    names: {
+      en: 'Coastal Twilight',
+      es: 'Crepúsculo Costero',
+      de: 'Küstendämmerung',
+      fr: 'Crépuscule Côtier',
+      pt: 'Crepúsculo Costeiro',
+    },
+  },
+];
+
+export const LEVEL_THEMES: LevelTheme[] = [
+  {
+    name: 'Magenta',
+    tileBg: '#D946EF',
+    tileBorder: '#F0ABFC',
+    tileShadow: '#A21CAF',
+    wheelAccent: '#D946EF',
+    lineColor: '#E879F9',
+    pillBg: '#C026D3',
+  },
+  {
+    name: 'Sky Blue',
+    tileBg: '#0EA5E9',
+    tileBorder: '#7DD3FC',
+    tileShadow: '#0369A1',
+    wheelAccent: '#0EA5E9',
+    lineColor: '#38BDF8',
+    pillBg: '#0284C7',
+  },
+  {
+    name: 'Royal Purple',
+    tileBg: '#8B5CF6',
+    tileBorder: '#C4B5FD',
+    tileShadow: '#5B21B6',
+    wheelAccent: '#8B5CF6',
+    lineColor: '#A78BFA',
+    pillBg: '#7C3AED',
+  },
+  {
+    name: 'Emerald Green',
+    tileBg: '#10B981',
+    tileBorder: '#6EE7B7',
+    tileShadow: '#047857',
+    wheelAccent: '#10B981',
+    lineColor: '#34D399',
+    pillBg: '#059669',
+  },
+  {
+    name: 'Warm Orange',
+    tileBg: '#F97316',
+    tileBorder: '#FDBA74',
+    tileShadow: '#C2410C',
+    wheelAccent: '#F97316',
+    lineColor: '#FB923C',
+    pillBg: '#EA580C',
+  },
+  {
+    name: 'Crimson Red',
+    tileBg: '#E11D48',
+    tileBorder: '#FDA4AF',
+    tileShadow: '#9F1239',
+    wheelAccent: '#E11D48',
+    lineColor: '#FB7185',
+    pillBg: '#BE123C',
+  },
+];
+
+export interface LocalizedStrings {
+  tagline: string;
+  startGame: string;
+  continueLevel: (level: number) => string;
+  controlHint: string;
+  levelLabel: (level: number) => string;
+  coinsLabel: string;
+  bonusWordsTitle: string;
+  bonusWordsSubtitle: string;
+  bonusWordsEmpty: string;
+  bonusRewardBanner: string;
+  settingsTitle: string;
+  languageLabel: string;
+  soundLabel: string;
+  soundOn: string;
+  soundOff: string;
+  chaptersLabel: string;
+  resetProgress: string;
+  resetConfirm: string;
+  close: string;
+  levelCompleteTitle: string;
+  levelCompleteReward: (coins: number) => string;
+  nextLevel: string;
+  allLevelsCompleteTitle: string;
+  allLevelsCompleteBody: string;
+  replayFromStart: string;
+  notEnoughCoins: string;
+  noTilesLeft: string;
+  alreadyFound: string;
+  bonusWordFeedback: string;
+  shuffle: string;
+  hintSingle: string;
+  hintRocket: string;
+  bonusWordsBtn: string;
+  praises: string[];
+  wordsFoundCount: (found: number, total: number) => string;
+  chapterWord: string;
+  installApp: string;
+  installIOS: string;
+  installIOSTitle: string;
+  installIOSStep1: string;
+  installIOSStep2: string;
+  offlineNotice: string;
+  fullscreenLabel: string;
+  enterFullscreen: string;
+  exitFullscreen: string;
+}
+
+export const UI_STRINGS: Record<LanguageCode, LocalizedStrings> = {
+  en: {
+    tagline: 'Connect letters, unwind through scenic chapters',
+    startGame: 'Play Level 1',
+    continueLevel: (lvl) => `Continue Level ${lvl}`,
+    controlHint: 'Drag across letters to connect · Space to shuffle · M to mute',
+    levelLabel: (lvl) => `Level ${lvl}`,
+    coinsLabel: 'Coins',
+    bonusWordsTitle: 'Bonus Words',
+    bonusWordsSubtitle: 'Extra valid words not on the grid earn +5 coins each.',
+    bonusWordsEmpty: 'Swipe extra dictionary words to collect bonus coins here.',
+    bonusRewardBanner: '+5 Coins',
+    settingsTitle: 'Game Settings',
+    languageLabel: 'Language',
+    soundLabel: 'Sound Effects',
+    soundOn: 'On',
+    soundOff: 'Muted',
+    chaptersLabel: 'Select Level',
+    resetProgress: 'Reset Language Progress',
+    resetConfirm: 'Tap again to confirm reset',
+    close: 'Done',
+    levelCompleteTitle: 'Level Complete!',
+    levelCompleteReward: (coins) => `+${coins} Completion Bonus`,
+    nextLevel: 'Next Level',
+    allLevelsCompleteTitle: 'Journey Complete!',
+    allLevelsCompleteBody: 'You mastered all 15 levels in this language. Replay any level or try a new language!',
+    replayFromStart: 'Play From Level 1',
+    notEnoughCoins: 'Need more coins',
+    noTilesLeft: 'All letters revealed',
+    alreadyFound: 'Already found',
+    bonusWordFeedback: 'BONUS +5',
+    shuffle: 'Shuffle letters',
+    hintSingle: 'Reveal one letter (25 coins)',
+    hintRocket: 'Rocket reveal multiple letters (300 coins)',
+    bonusWordsBtn: 'Bonus Words',
+    praises: ['SMART!', 'GREAT!', 'MARVELOUS!', 'SPLENDID!', 'BRILLIANT!'],
+    wordsFoundCount: (f, t) => `${f} of ${t} words`,
+    chapterWord: 'Chapter',
+    installApp: 'Install App',
+    installIOS: 'Install on iOS',
+    installIOSTitle: 'Install on iPhone / iPad',
+    installIOSStep1: 'Tap the Share icon in the Safari toolbar.',
+    installIOSStep2: 'Scroll down and tap "Add to Home Screen".',
+    offlineNotice: 'Offline Mode · Using cached game data',
+    fullscreenLabel: 'Full Screen',
+    enterFullscreen: 'Full Screen',
+    exitFullscreen: 'Exit Full Screen',
+  },
+  es: {
+    tagline: 'Conecta letras y recorre paisajes serenos',
+    startGame: 'Jugar Nivel 1',
+    continueLevel: (lvl) => `Continuar Nivel ${lvl}`,
+    controlHint: 'Desliza sobre las letras · Espacio para mezclar · M silenciar',
+    levelLabel: (lvl) => `Nivel ${lvl}`,
+    coinsLabel: 'Monedas',
+    bonusWordsTitle: 'Palabras Extra',
+    bonusWordsSubtitle: 'Las palabras válidas fuera del tablero otorgan +5 monedas.',
+    bonusWordsEmpty: 'Desliza palabras válidas adicionales para ganar monedas extra.',
+    bonusRewardBanner: '+5 Monedas',
+    settingsTitle: 'Ajustes',
+    languageLabel: 'Idioma',
+    soundLabel: 'Efectos de Sonido',
+    soundOn: 'Activado',
+    soundOff: 'Silenciado',
+    chaptersLabel: 'Elegir Nivel',
+    resetProgress: 'Reiniciar Progreso',
+    resetConfirm: 'Pulsa de nuevo para confirmar',
+    close: 'Listo',
+    levelCompleteTitle: '¡Nivel Completado!',
+    levelCompleteReward: (coins) => `+${coins} Bono de Nivel`,
+    nextLevel: 'Siguiente Nivel',
+    allLevelsCompleteTitle: '¡Viaje Completado!',
+    allLevelsCompleteBody: 'Has superado los 15 niveles en este idioma. Repite cualquier nivel o cambia de idioma.',
+    replayFromStart: 'Jugar desde el Nivel 1',
+    notEnoughCoins: 'Faltan monedas',
+    noTilesLeft: 'Todo revelado',
+    alreadyFound: 'Ya encontrada',
+    bonusWordFeedback: 'EXTRA +5',
+    shuffle: 'Mezclar letras',
+    hintSingle: 'Revelar una letra (25 monedas)',
+    hintRocket: 'Cohete: revela varias letras (300 monedas)',
+    bonusWordsBtn: 'Palabras Extra',
+    praises: ['¡GENIAL!', '¡EXCELENTE!', '¡MARAVILLOSO!', '¡BRILLANTE!', '¡INCREÍBLE!'],
+    wordsFoundCount: (f, t) => `${f} de ${t} palabras`,
+    chapterWord: 'Capítulo',
+    installApp: 'Instalar App',
+    installIOS: 'Instalar en iOS',
+    installIOSTitle: 'Instalar en iPhone / iPad',
+    installIOSStep1: 'Toca el botón Compartir en Safari.',
+    installIOSStep2: 'Desplázate hacia abajo y elige "Añadir a pantalla de inicio".',
+    offlineNotice: 'Modo sin conexión · Jugando con datos en caché',
+    fullscreenLabel: 'Pantalla Completa',
+    enterFullscreen: 'Pantalla Completa',
+    exitFullscreen: 'Salir de Pantalla Completa',
+  },
+  de: {
+    tagline: 'Verbinde Buchstaben durch malerische Kapitel',
+    startGame: 'Level 1 Starten',
+    continueLevel: (lvl) => `Weiter Level ${lvl}`,
+    controlHint: 'Über Buchstaben ziehen · Leertaste Mischen · M Stumm',
+    levelLabel: (lvl) => `Level ${lvl}`,
+    coinsLabel: 'Münzen',
+    bonusWordsTitle: 'Bonuswörter',
+    bonusWordsSubtitle: 'Gültige Wörter außerhalb des Gitters bringen +5 Münzen.',
+    bonusWordsEmpty: 'Finde zusätzliche Wörter im Rad für extra Münzen.',
+    bonusRewardBanner: '+5 Münzen',
+    settingsTitle: 'Einstellungen',
+    languageLabel: 'Sprache',
+    soundLabel: 'Soundeffekte',
+    soundOn: 'An',
+    soundOff: 'Stumm',
+    chaptersLabel: 'Level Wählen',
+    resetProgress: 'Fortschritt Zurücksetzen',
+    resetConfirm: 'Erneut tippen zum Bestätigen',
+    close: 'Fertig',
+    levelCompleteTitle: 'Level Geschafft!',
+    levelCompleteReward: (coins) => `+${coins} Abschlussbonus`,
+    nextLevel: 'Nächstes Level',
+    allLevelsCompleteTitle: 'Reise Abgeschlossen!',
+    allLevelsCompleteBody: 'Du hast alle 15 Level in dieser Sprache gemeistert!',
+    replayFromStart: 'Ab Level 1 Spielen',
+    notEnoughCoins: 'Zu wenig Münzen',
+    noTilesLeft: 'Alles aufgedeckt',
+    alreadyFound: 'Schon gefunden',
+    bonusWordFeedback: 'BONUS +5',
+    shuffle: 'Buchstaben mischen',
+    hintSingle: 'Einen Buchstaben zeigen (25 Münzen)',
+    hintRocket: 'Rakete: mehrere Buchstaben (300 Münzen)',
+    bonusWordsBtn: 'Bonuswörter',
+    praises: ['KLASSE!', 'GROSSARTIG!', 'WUNDERBAR!', 'BRILLANT!', 'FANTASTISCH!'],
+    wordsFoundCount: (f, t) => `${f} von ${t} Wörtern`,
+    chapterWord: 'Kapitel',
+    installApp: 'App Installieren',
+    installIOS: 'Auf iOS Installieren',
+    installIOSTitle: 'Auf iPhone / iPad Installieren',
+    installIOSStep1: 'Tippe auf das Teilen-Symbol in Safari.',
+    installIOSStep2: 'Scrolle nach unten und tippe auf "Zum Home-Bildschirm".',
+    offlineNotice: 'Offline-Modus · Gecachte Daten aktiv',
+    fullscreenLabel: 'Vollbild',
+    enterFullscreen: 'Vollbild',
+    exitFullscreen: 'Vollbild Beenden',
+  },
+  fr: {
+    tagline: 'Reliez les lettres au fil de chapitres apaisants',
+    startGame: 'Jouer Niveau 1',
+    continueLevel: (lvl) => `Continuer Niveau ${lvl}`,
+    controlHint: 'Glissez sur les lettres · Espace Mélanger · M Muet',
+    levelLabel: (lvl) => `Niveau ${lvl}`,
+    coinsLabel: 'Pièces',
+    bonusWordsTitle: 'Mots Bonus',
+    bonusWordsSubtitle: 'Les mots valides hors grille rapportent +5 pièces chacun.',
+    bonusWordsEmpty: 'Trouvez des mots supplémentaires pour gagner des pièces.',
+    bonusRewardBanner: '+5 Pièces',
+    settingsTitle: 'Paramètres',
+    languageLabel: 'Langue',
+    soundLabel: 'Effets Sonores',
+    soundOn: 'Activé',
+    soundOff: 'Muet',
+    chaptersLabel: 'Choisir un Niveau',
+    resetProgress: 'Réinitialiser la Progression',
+    resetConfirm: 'Appuyez encore pour confirmer',
+    close: 'Fermer',
+    levelCompleteTitle: 'Niveau Terminé !',
+    levelCompleteReward: (coins) => `+${coins} Bonus de Fin`,
+    nextLevel: 'Niveau Suivant',
+    allLevelsCompleteTitle: 'Voyage Terminé !',
+    allLevelsCompleteBody: 'Vous avez terminé les 15 niveaux dans cette langue !',
+    replayFromStart: 'Rejouer au Niveau 1',
+    notEnoughCoins: 'Pas assez de pièces',
+    noTilesLeft: 'Tout est révélé',
+    alreadyFound: 'Déjà trouvé',
+    bonusWordFeedback: 'BONUS +5',
+    shuffle: 'Mélanger les lettres',
+    hintSingle: 'Révéler une lettre (25 pièces)',
+    hintRocket: 'Fusée : révéler plusieurs lettres (300 pièces)',
+    bonusWordsBtn: 'Mots Bonus',
+    praises: ['BRAVO !', 'SUPERBE !', 'MERVEILLEUX !', 'BRILLANT !', 'MAGNIFIQUE !'],
+    wordsFoundCount: (f, t) => `${f} sur ${t} mots`,
+    chapterWord: 'Chapitre',
+    installApp: "Installer l'App",
+    installIOS: 'Installer sur iOS',
+    installIOSTitle: 'Installer sur iPhone / iPad',
+    installIOSStep1: "Appuyez sur le bouton Partager dans Safari.",
+    installIOSStep2: 'Faites défiler et appuyez sur "Sur l\'écran d\'accueil".',
+    offlineNotice: 'Mode Hors Ligne · Données en cache utilisées',
+    fullscreenLabel: 'Plein Écran',
+    enterFullscreen: 'Plein Écran',
+    exitFullscreen: 'Quitter le Plein Écran',
+  },
+  pt: {
+    tagline: 'Conecte letras em capítulos serenos e paisagens',
+    startGame: 'Jogar Nível 1',
+    continueLevel: (lvl) => `Continuar Nível ${lvl}`,
+    controlHint: 'Deslize pelas letras · Espaço Embaralhar · M Mudo',
+    levelLabel: (lvl) => `Nível ${lvl}`,
+    coinsLabel: 'Moedas',
+    bonusWordsTitle: 'Palavras Bônus',
+    bonusWordsSubtitle: 'Palavras válidas fora da grade dão +5 moedas cada.',
+    bonusWordsEmpty: 'Encontre palavras extras para acumular moedas aqui.',
+    bonusRewardBanner: '+5 Moedas',
+    settingsTitle: 'Configurações',
+    languageLabel: 'Idioma',
+    soundLabel: 'Efeitos Sonoros',
+    soundOn: 'Ligado',
+    soundOff: 'Mudo',
+    chaptersLabel: 'Selecionar Nível',
+    resetProgress: 'Reiniciar Progresso',
+    resetConfirm: 'Toque novamente para confirmar',
+    close: 'Pronto',
+    levelCompleteTitle: 'Nível Concluído!',
+    levelCompleteReward: (coins) => `+${coins} Bônus de Nível`,
+    nextLevel: 'Próximo Nível',
+    allLevelsCompleteTitle: 'Jornada Concluída!',
+    allLevelsCompleteBody: 'Você completou todos os 15 níveis neste idioma!',
+    replayFromStart: 'Jogar do Nível 1',
+    notEnoughCoins: 'Moedas insuficientes',
+    noTilesLeft: 'Tudo revelado',
+    alreadyFound: 'Já encontrada',
+    bonusWordFeedback: 'BÔNUS +5',
+    shuffle: 'Embaralhar letras',
+    hintSingle: 'Revelar uma letra (25 moedas)',
+    hintRocket: 'Foguete: revelar várias letras (300 moedas)',
+    bonusWordsBtn: 'Palavras Bônus',
+    praises: ['ÓTIMO!', 'EXCELENTE!', 'MARAVILHOSO!', 'BRILHANTE!', 'INCRÍVEL!'],
+    wordsFoundCount: (f, t) => `${f} de ${t} palavras`,
+    chapterWord: 'Capítulo',
+    installApp: 'Instalar Aplicativo',
+    installIOS: 'Instalar no iOS',
+    installIOSTitle: 'Instalar no iPhone / iPad',
+    installIOSStep1: 'Toque no ícone Compartilhar no Safari.',
+    installIOSStep2: 'Role para baixo e toque em "Adicionar à Tela de Início".',
+    offlineNotice: 'Modo Offline · Usando dados salvos em cache',
+    fullscreenLabel: 'Tela Cheia',
+    enterFullscreen: 'Tela Cheia',
+    exitFullscreen: 'Sair da Tela Cheia',
+  },
+};
