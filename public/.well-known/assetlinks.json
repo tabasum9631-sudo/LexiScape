@@ -1,15 +1,9 @@
-[
-  {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "app.vercel.lexi_scape_yq3u.twa",
-      "sha256_cert_fingerprints": [
-        "34:FD:72:6B:36:B6:CF:3B:C7:F1:D9:39:F8:79:97:0D:4C:8C:A8:1E:76:2C:AD:7D:9D:FC:E9:63:54:23:FA:1D"
-      ]
-    }
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.vercel.lexi_scape_yq3u.twa",
+    "sha256_cert_fingerprints":
+    ["6C:93:FF:24:9F:21:C3:D8:58:D6:91:00:43:90:D5:98:AD:2D:CB:8C:72:EF:D0:13:20:4D:B7:AE:BB:62:6C:64"]
   }
-]
-
+}]
